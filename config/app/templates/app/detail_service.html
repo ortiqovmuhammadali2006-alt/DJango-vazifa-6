@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> {{title}} </title>
+</head>
+<body>
+
+    <a href="{% url 'home' %}" style="text-decoration: none;">
+        <h1 style="text-align: center; color: blueviolet;box-shadow: 10px 20px 30px; border-radius: 20px 30px 20px 30px; border-color: blue; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Back to page</h1>
+    </a>
+
+    
+    
+    <ul>
+        <li> Service title: {{ service.title }} </li>
+        <li> Service description: {{service.description}} </li>
+        <li> Service price: {{ service.price }} </li>
+        <li> Service duration: {{ service.duration }} </li>
+        <li> Service created: {{ service.created_at }} </li>
+        <li> Service category: {{ service.category.title }} </li>
+        <li> Service mechanic: {{ service.mechanic.title }} </li>
+
+        
+
+    </ul>
+    
+</body>
+</html>

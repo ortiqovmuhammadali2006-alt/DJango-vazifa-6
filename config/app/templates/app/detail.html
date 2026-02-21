@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> {{title}} </title>
+</head>
+<body>
+
+
+    <a href="{% url 'home' %}" style="text-decoration: none;">
+        <h1 style="text-align: center; color: blueviolet;box-shadow: 10px 20px 30px; border-radius: 20px 30px 20px 30px; border-color: blue; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Back to page</h1>
+    </a>
+
+    
+    
+    <hr>
+    <ul>
+        <li> 
+            <h2 style="color: red;"> Mechanic fullname:
+                <a href="{% url 'mechanic' mechanic.id %}" style="text-decoration: none;">
+                    {{ mechanic.firstname }} {{ mechanic.lastname }}
+                </a>
+            </h2>
+        </li>
+
+        {% if mechanic.photo %}
+        <li>
+            <a href="{% url 'mechanic' mechanic.id %}">
+                <img src="{{ mechanic.photo.url }}" width="400" height="300">
+            </a>
+        </li>
+        {% endif %}
+
+        <li>Active: {{ mechanic.is_active }}</li>
+        <li>Phone: {{ mechanic.phone_number }}</li>
+        <li>Experience year: {{ mechanic.experince_year }}</li>
+    </ul>
+    
+    
+</body>
+</html>
